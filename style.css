@@ -1,53 +1,105 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CHECK IT OUT! IT'S OWEN!</title>
-    <!-- The style.css file allows you to change the look of your web pages.
-         If you include the next line in all your web pages, they will all share the same look.
-         This makes it easier to make new pages for your site. -->
-    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
-    
-  </head>
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+body {
+  margin: 0;
+  background-color: black;
+  color: white;
+  font-family: octosquares;
+  font-size: 30px;
+}
+
+@font-face { font-family: "spaceships"; src: url("./Ovnis.ttf") format("truetype"); } 
+@font-face { font-family: "octosquares"; src: url("./octosquares.ttf") format("truetype"); } 
+breaker {
+  margin-left: 200px;
+  background-color: black;
+  color: red;
+  font-family: spaceships;
+  font-size: 20px;
+}
+
+.jittery{
+  animation-duration: .5s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: jitter;
+}
+
+.bobbing{
+  animation-duration: 2.5s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-name: bob;
+}
+
+.box{
+  background-color: black;
+  color: red;
+  font-family: octosquares;
   
-  <body>
-  <ul>
-      <li><a href = "#home">home</a></li>
-      <li><a href = "warhammer.html">ork cry</a></li>
-      <li><a href = "photoshop.html">photoshop</a></li>
-      <li><a href = "csp-work.html">AP CSP work</a></li>
-    </ul>
-    <div style = "margin-left: 200px;">
-    <h1 id = "home">Owen Smoot</h1>
-    
-    <p>Hi, I'm Owen. I make <strong>video games</strong> and <em>art</em>, as well as some other stuff. Check out my itch.io page where I put my video games: <a href="https://glubtubbis3.itch.io/">Very cool video games</a>.</p>
-    </div>
-  </body>
-  <breaker>
-  <div style = "margin-left: 200px;">
-  <p class = "bobbing">fyancujilanmiqlnuiofdnajsklqezxciu</p>
-  </div>
-  </breaker>
-  <body>
-  <div style = "margin-left: 200px;">
-    <p>Here's some of the stuff I've made in photoshop:</p>
-    <img src="/Surreal Estate.png" alt="Surreal estate">
-    <img src="/Street1-edited.png" height="378" width ="504">
-    <img src="/Cancer poster 2.jpg">
-    
-    <div class = "box">
-      <p id = "ork">WAAAAAGHHHHH!!!</p>
-    </div>
-    
-    <p>Here's some of the projects I made for my AP Computer Science Principles class</p>
-    <p><a href="https://studio.code.org/projects/applab/c5075bc4-0e68-4693-952e-d30e49274133"> "Procgen" outer space</a></p>
-    <p><a href = "https://studio.code.org/projects/applab/b5f7fe1d-8d27-4ca8-aa80-3ff459450811"> "slot machine"</a></p>
-    </div>  
-  </body>
-  <breaker>
-  <div style = "margin-left: 200px">
-  <p>listen to talking heads</p>
-  </div>
-  </breaker>
-</html>
+  font-size: 75px;
+}
+
+ul{
+  list-style-type: none;
+  margin: 0;
+  margin-left: 0;
+  padding: 0;
+  width: 200px;
+  height : 100%;
+  background-color: #000000;
+  position: fixed; 
+  overflow: auto; 
+  top: 0;
+}
+
+li{
+  margin-left: 0;
+ display: block;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none; 
+}
+@keyframes jitter {
+    10% {
+        transform: translate(-2px, -3px);
+    }
+    20% {
+        transform: translate(3px, 2px);
+    }
+    30% {
+        transform: translate(-4px, -5px);
+    }
+    40% {
+        transform: translate(2px, 3px);
+    }
+    50% {
+        transform: translate(-1px, -2px);
+    }
+    60% {
+        transform: translate(0px, 3px);
+    }
+    70% {
+        transform: translate(-2px, -4px);
+    }
+    80% {
+        transform: translate(3px, 5px);
+    }
+    90% {
+        transform: translate(-5px, -3px);
+    }
+    100% {
+        transform: translate(3px, 1px) ;
+    }
+}
+
+@keyframes bob {
+    50% {
+      transform: translate(0px, -10px)
+    }
+}
+
